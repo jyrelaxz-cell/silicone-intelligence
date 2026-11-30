@@ -291,5 +291,175 @@
     ],
     "matched": [],
     "score": 42
+  },
+  {
+    "title": "Polydimethylsiloxane Elastomer Containing a Carbon Dioxide-Curable Component with Tunable Stiffness",
+    "url": "https://doi.org/10.1021/acs.macromol.6c02341",
+    "date": "2026-11-23",
+    "summary": "Abstract \n                   Carbon dioxide (CO2)-curable elastomers, with increasing moduli upon CO2 exposure, are attractive as functional polymer materials for CO2 capture and utilization. Polyethyleneimine (PEI) has conventionally been used as the CO2-curable component; however, PEI-based elastomers lose their CO2 curability when the PEI content exceeds a certain threshold, and the stiffness of their CO2-cured domains is difficult to adjust as per convenience. To address these limitations, we investigated amine-functionalized polydimethylsiloxane (amine-PDMS) as an alternative CO2-curable component. Amine-PDMS reacts with CO2 even in the bulk state, and the stiffness of its CO2-cured domains can be controlled by varying the amine content. We synthesized CO2-curable silicone elastomers comprising an amine-PDMS containing 52 mol% amine units (a52) and an epoxy-terminated PDMS. The resulting materials formed disordered microphase-separated structures consisting of CO2-curable a52-rich domains and highly CO2-permeable PDMS-rich domains. CO2 diffused into the bulk material through the PDMS-rich domains and reacted with the amine groups in the a52-rich domains to form ammonium carbamate and carbamic acid. Consequently, the a52-based elastomers exhibited rapid CO2-curing behavior over a broad composition range. CO2 addition increased the glass transition temperature of the a52-rich domains to approximately 40 °C and increased the modulus of the elastomers by up to approximately 670-fold. By varying the a52 content, the modulus, strain at break, and toughness of the CO2-cured elastomers were able to be tuned over wide ranges; for example, the Young's modulus of the CO2-cured materials is tunable from 1.5 to 800 MPa. Thus, amine-PDMS as the CO2-curable component is a practical strategy for controlling the stiffness of the CO2-cured domains and for designing CO2-curable elastomers with widely tunable mechanical properties.",
+    "source": "ACS - Macromolecules",
+    "source_score": 15,
+    "doi": "10.1021/acs.macromol.6c02341",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 47
+  },
+  {
+    "title": "Dynamic Compression Behavior of\n                     UV \n                    ‐Aged Silicone Rubber Across Wide Ranges of Strain Rate and Temperature",
+    "url": "https://doi.org/10.1002/pen.71056",
+    "date": "2026-11-27",
+    "summary": "ABSTRACT \n                   \n                    To elucidate the dynamic response of silicone rubber subjected to extreme thermal environments and high strain‐rate loading, dynamic compression tests were conducted using a split Hopkinson pressure bar (SHPB) on specimens with different equivalent aging times over a temperature range of −40°C to 200°C and strain rates of 1 × 10\n                     3 \n                    –7 × 10\n                     3 \n                     s\n                     −1 \n                    . Constant strain‐rate loading was achieved through waveform shaping. Microstructural evolution and damage mechanisms were characterized using differential scanning calorimetry (DSC) and scanning electron microscopy (SEM). The results show that silicone rubber exhibits pronounced strain‐rate sensitivity across the investigated temperature range. Increasing temperature generally reduces the dynamic stiffness, while the strain‐rate dependence varies with temperature. At −40°C, the material exhibits a markedly different mechanical response, with a pronounced increase in stiffness under high‐rate loading. The effect of UV aging on the modulus is also temperature‐dependent: non‐monotonic variations are observed between −20°C and 200°C, whereas a progressive decrease occurs at −40°C with increasing nominal aging level. SEM observations reveal more extensive cracking, tearing, and delamination in the aged specimens under the examined loading conditions. DSC measurements identify a pronounced low‐temperature endothermic event near −42°C, although its physical origin cannot be definitively determined from the present results. These findings provide experimental insight into the combined effects of temperature, strain rate, and accelerated UV aging on the dynamic compressive response of silicone rubber, and may serve as a reference for evaluating its mechanical behavior under comparable thermal and dynamic loading conditions.",
+    "source": "Wiley - Polymer Engineering and Science",
+    "source_score": 13,
+    "doi": "10.1002/pen.71056",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 45
+  },
+  {
+    "title": "Synthesis of Polyhedral Oligomeric Silsesquioxane Based on Molecular Design and Its Performance Research in Silicone Rubber",
+    "url": "https://doi.org/10.1002/pen.71024",
+    "date": "2026-11-24",
+    "summary": "ABSTRACT \n                   \n                    Silicone potting compounds are widely used in the field of electronic encapsulation; however, conventional filler modification typically requires high filler loading and can compromise the material's processability and mechanical properties. In this study, we synthesized nC‐POSS (2C/4C/6C/8C) with a tunable number of crosslinking groups via photo‐click chemistry. We introduced it as a reactive nano‐crosslinking agent into vinyl‐terminated PDMS to prepare room‐temperature vulcanizing silicone rubber (nC‐POSS‐SR). The dispersion, crosslinking network, thermal properties, mechanical properties, dynamic thermomechanical properties and electrical properties of the composite materials were systematically investigated. nC‐POSS achieves good dispersion through inorganic–inorganic affinity and organic–organic compatibility; its vinyl groups undergo a hydrosilylation reaction with Si–H bonds to form additional crosslinking sites. The 4C‐POSS‐SR/10% composite exhibited the best overall performance: tensile strength increased from 0.73 to 2.29 MPa (+213%), while elongation at break and energy storage modulus increased in tandem; the gel fraction and crosslinking density reached their maximum values (96% and 3.4 × 10\n                     −4 \n                     mol/cm\n                     3 \n                    , respectively). In an air atmosphere, the\n                     T \n                     5% \n                    of 2C‐POSS‐SR/10% increased by 122.29°C, while the 8C‐POSS‐SR/10% composite achieved a residual carbon content of 65.88% at 800°C; testing in an N\n                     2 \n                    atmosphere further confirmed the material's intrinsic thermal stability. The composites maintained a high volume resistivity (&gt; 10\n                     14 \n                     Ω cm) and low dielectric loss (&lt; 0.01 at 1 kHz), with the dielectric constant being lowest at a 10% loading. Excessive filling (15%) causes agglomeration and incomplete curing, leading to a decline in performance. These lightweight (1.01–1.03 g/cm\n                     3 \n                    ) nC‐POSS‐SR composites combine excellent mechanical, thermal and insulating properties, offering broad application prospects in the field of high‐performance electronic packaging.",
+    "source": "Wiley - Polymer Engineering and Science",
+    "source_score": 13,
+    "doi": "10.1002/pen.71024",
+    "topics": [
+      "EMI and Conductivity"
+    ],
+    "matched": [
+      "volume resistivity"
+    ],
+    "score": 55
+  },
+  {
+    "title": "Wireless Mesh-Network and Edge-AI Based Quad-Hybrid Seismic Shield System for Non-Invasive Earthquake Retrofitting of Existing Buildings",
+    "url": "https://doi.org/10.5281/zenodo.24622629",
+    "date": "2026-11-28",
+    "summary": "आधिकारिक शोध एवं निर्माण प्रपत्र (OFFICIAL RESEARCH & MANUFACTURING PAPER)आविष्कार का शीर्षक (Title of Invention):वायरलेस मेश-नेटवर्क एवं AI आधारित 'चतुर्भुज हाइब्रिड भूकंपरोधी कवच प्रणाली'(Wireless Mesh-Network & AI-Based Quad-Hybrid Seismic Shield System)आविष्कारक का नाम (Inventor Name): बंटी कुमावत (Banti Kumawat)स्थान (Location): झुंझुनूं, राजस्थान, भारत (Jhunjhunu, Rajasthan, India)दिनांक: 28 नवंबर 20261. शोध का सारांश एवं उद्देश्य (Abstract & Objective)पारंपरिक भूकंपरोधी तकनीकें (जैसे Base Isolation) केवल नई इमारतों की नींव खोदकर ही लगाई जा सकती हैं, जो पहले से बने हुए करोड़ों घरों के लिए असंभव और अत्यंत खर्चीली हैं। इस शोध का मुख्य उद्देश्य एक ऐसी आधुनिक, किफायती और बिना तोड़-फोड़ (Non-Invasive) इंस्टॉल होने वाली सुरक्षा प्रणाली का निर्माण करना है, जो बने हुए घरों के अंदर से ही भूकंप की विनाशकारी तरंगों को पहचान कर उन्हें सोख ले और मकान को गिरने से बचाए।2. आवश्यक सामग्री की सूची (Bill of Materials - BOM)इस पूरे सिस्टम को बनाने के लिए दो मुख्य इकाइयों (Units) का निर्माण किया जाएगा, जिनकी सामग्री नीचे दी गई है:अ. इकाई-1: फर्श पर चिपकने वाला 'मास्टर AI सेंसर' (Floor Master AI Unit)1. बाहरी आवरण (Casing): उच्च शक्ति वाला एबीएस प्लास्टिक (ABS Plastic) या एल्युमिनियम अलॉय बॉक्स (आकार: लगभग 6x6 इंच)।2. चिपकने वाला पदार्थ (Adhesive Base): इंडस्ट्रियल ग्रेड एपॉक्सी रेज़िन (Industrial Epoxy Resin) या हाई-बॉन्ड सिलिकॉन एडहेसिव पैड।3. सेंसर चिप (Seismic Sensor): MEMS 3-Axis Accelerometer और Gyroscope सेंसर (जैसे MPU-6050 या ADXL355 — जो ज़मीन के सूक्ष्म कंपन को भी पकड़ लेता है)।4. माइक्रोकंट्रोलर और AI चिप: ESP32-S3 या Raspberry Pi Pico W (जिसमें AI एल्गोरिदम और Wi-Fi/Mesh नेटवर्किंग इन-बिल्ट होती है)।5. आंतरिक सुरक्षा शॉकर: 4 छोटे माइक्रो-स्प्रिंग और सिलिकॉन जेल पैड (जो सेंसर के सर्किट बोर्ड को झटकों से बचाएंगे)।6. बैटरी बैकअप: 3.7V लिथियम-आयन रिचार्जेबल बैटरी और ऑटो-चार्जिंग सर्किट।ब. इकाई-2: '4-इन-1 हाइब्रिड कोना कवच' (Quad-Hybrid Corner Shield Unit)(यह इकाई घर के प्रत्येक कमरे के सभी ऊपरी और निचले कोनों में लगाई जाएगी)1. बाहरी फ्रेम (Structural Bracket): 5mm मोटी गैल्वेनाइज्ड स्टील (Galvanized Steel) की L-आकार की मज़बूत प्लेटें।2. परत-1 (शॉक एब्जॉर्बर पैड): हाई-डेंसिटी नियोप्रीन रबर (Neoprene Rubber) या पॉलीयूरेथेन (Polyurethane) पैड।3. परत-2 (मैकेनिकल शॉकर): हैवी-ड्यूटी क्रोम-सिलिकॉन स्टील कॉइल स्प्रिंग (Heavy-Duty Coil Springs)।4. परत-3 (हाइड्रॉलिक डैम्पर): मिनी हाइड्रॉलिक पिस्टन सिलेंडर (जिसमें हाई-विस्कोसिटी सिलिकॉन ऑयल भरा हो)।5. परत-4 (स्मार्ट इलेक्ट्रो-मैग्नेट): कॉपर वाइंडिंग वाला इलेक्ट्रो-मैग्नेटिक कॉइल और मैग्नेटोरियोलॉजिकल फ्लूइड (MR Fluid) चैंबर।6. वायरलेस ट्रांसीवर: LoRa (Long Range) या ESP-NOW मेश नेटवर्किंग मॉड्यूल (बिना इंटरनेट के आपस में सिग्नल भेजने के लिए)।7. स्थापना सामग्री (Mounting Hardware): हैवी-ड्यूटी एंकर बोल्ट (Anchor Bolts) और इंडस्ट्रियल केमिकल एंकर।3. निर्माण की संपूर्ण विधि (Step-by-Step Manufacturing Process)चरण 1: 'मास्टर AI सेंसर' (फर्श यूनिट) का निर्माण1. सेंसर और AI प्रोग्रामिंग: सबसे पहले ESP32-S3 माइक्रोकंट्रोलर को ADXL355 एक्सेलेरोमीटर सेंसर से जोड़ा जाता है। इसमें Machine Learning (TinyML) का कोड अपलोड किया जाता है, जो सामान्य कंपन (जैसे भारी वाहन गुजरना) और असली भूकंप की शुरुआती तरंगों (P-waves) के बीच अंतर करना जानता है।2. आंतरिक शॉक-प्रूफिंग: इस इलेक्ट्रॉनिक सर्किट बोर्ड को सीधे बॉक्स में कसने के बजाय, चारों कोनों पर माइक्रो-स्प्रिंग और सिलिकॉन जेल पैड के ऊपर तैरती हुई अवस्था (Suspended State) में फिट किया जाता है। इससे तेज़ भूकंप में भी यह चिप टूटेगी नहीं।3. आवरण और बेस: पूरे सर्किट और बैटरी को वाटरप्रूफ एल्युमिनियम बॉक्स में बंद करके इसके निचले हिस्से पर हाई-बॉन्ड इंडस्ट्रियल एडहेसिव परत लगाई जाती है।चरण 2: '4-इन-1 हाइब्रिड कोना कवच' का निर्माण1. स्टील फ्रेम की कटिंग: सबसे पहले 5mm मोटी स्टील शीट को काटकर दो L-आकार के ब्रैकेट बनाए जाते हैं—एक दीवार के लिए और दूसरा छत/पिलर के जोड़ के लिए।2. रबर पैड की परत: स्टील ब्रैकेट के निचले हिस्से में 10mm मोटा नियोप्रीन रबर शॉक एब्जॉर्बर पैड चिपकाया जाता है, जो दीवार और धातु के बीच सीधा घर्षण रोकता है।3. स्प्रिंग और हाइड्रॉलिक असेंबली: दोनों स्टील ब्रैकेट्स के बीच में हैवी-ड्यूटी स्प्रिंग शॉकर और हाइड्रॉलिक पिस्टन सिलेंडर को समानांतर (Parallel) वेल्ड या बोल्ट किया जाता है। स्प्रिंग झटके को सोखेगा और हाइड्रॉलिक ऑयल झटके की गति को धीमा करेगा।4. इलेक्ट्रो-मैग्नेटिक नियंत्रण जोड़ना: हाइड्रॉलिक पिस्टन के चारों ओर इलेक्ट्रो-मैग्नेटिक कॉइल लपेटा जाता है। जब इसमें करंट प्रवाहित होता है, तो चुंबकीय क्षेत्र पिस्टन के भीतर के द्रव को गाढ़ा या पतला कर देता है, जिससे शॉकर की कठोरता (Stiffness) तुरंत बदल जाती है।5. मेश नेटवर्क चिप लगाना: प्रत्येक कोना यूनिट के ऊपर एक छोटा वायरलेस ट्रांसीवर बॉक्स लगाया जाता है, जो इलेक्ट्रो-मैग्नेट और बैटरी से जुड़ा होता है।चरण 3: घर में स्थापना (Installation Process)1. फर्श पर स्थापना: घर के मुख्य कमरे के केंद्र में फर्श को साफ करके मास्टर AI सेंसर को इंडस्ट्रियल एडहेसिव से मज़बूती से चिपका दिया जाता है।2. कोनों में स्थापना: घर के प्रत्येक कमरे के चारों ऊपरी कोनों (जहाँ दो दीवारें और छत मिलती हैं) में एंकर बोल्ट की मदद से 4-इन-1 हाइब्रिड कोना कवच को कस दिया जाता है।3. नेटवर्क सिंक्रोनाइज़ेशन: सभी यूनिट्स को ऑन किया जाता है। मास्टर AI सेंसर और कोनों के सभी कवच ऑटोमैटिक रूप से एक वायरलेस मेश नेटवर्क (Wireless Mesh Network) बना लेते हैं और आपस में सिग्नल की जांच करते हैं।4. कार्यप्रणाली (System Working Mechanism)1. चरण-1 (पूर्व-चेतावनी): जैसे ही ज़मीन के नीचे टेक्टोनिक प्लेट्स खिसकती हैं और भूकंप की पहली तरंग (P-wave) आती है, फर्श पर चिपका मास्टर AI सेंसर 0.5 सेकंड के भीतर इसे पहचान लेता है।2. चरण-2 (तत्काल संवाद): बिना किसी इंटरनेट या बाहरी नेटवर्क के, मास्टर सेंसर वायरलेस मेश सिग्नल के ज़रिए घर के सभी कोनों में लगे 4-इन-1 कवच को एक साथ अलर्ट भेजता है। कोनों की सभी यूनिट्स भी आपस में एक-दूसरे को सिग्नल भेजकर सिंक्रोनाइज़ हो जाती हैं।3. चरण-3 (ऊर्जा अवशोषण): मुख्य झटका (S-wave) पहुँचने से ठीक पहले, कोनों में लगे इलेक्ट्रो-मैग्नेट सक्रिय होकर शॉकर और हाइड्रॉलिक सिस्टम को भूकंप की तीव्रता के अनुसार सेट कर देते हैं।4. चरण-4 (संतुलन): जब मकान हिलता है, तो रबर पैड, स्प्रिंग शॉकर, हाइड्रॉलिक पिस्टन और मैग्नेटिक बल मिलकर मकान की गतिज ऊर्जा (Kinetic Energy) को अपने अंदर सोख लेते हैं और विपरीत दिशा में संतुलन बनाते हैं। इससे दीवारों में दरार नहीं आती और मकान गिरने से बच जाता है।5. आविष्कार की विशिष्टताएँ (Key Innovations & Patent Claims)1. पूर्णतः गैर-विनाशकारी (Non-Invasive): पुराने और बने हुए घरों में बिना नींव खोदे या दीवार तोड़े लगाया जा सकता है।2. चतुर्भुज सुरक्षा (Quad-Protection): एक ही कोना यूनिट में रबर पैड + स्प्रिंग शॉकर + हाइड्रॉलिक डैम्पर + AI इलेक्ट्रो-मैग्नेट का अनूठा संगम।3. फेल-सेफ डिज़ाइन (Fail-Safe): भूकंप के दौरान बिजली कट जाने पर भी बैटरी बैकअप और मैकेनिकल स्प्रिंग-हाइड्रॉलिक सिस्टम मकान की सुरक्षा जारी रखते हैं।आधिकारिक शोध एवं इंजीनियरिंग निर्माण प्रपत्र(OFFICIAL RESEARCH, ENGINEERING DESIGN & MANUFACTURING SPECIFICATION)आविष्कार का पूर्ण शीर्षक:वायरलेस मेश-नेटवर्क एवं आर्टिफिशियल इंटेलिजेंस (AI) आधारित 'चतुर्भुज हाइब्रिड भूकंपरोधी कवच प्रणाली'(Wireless Mesh-Network & AI-Based Quad-Hybrid Seismic Shield System)मुख्य आविष्कारक (Principal Inventor): बंटी कुमावत (Banti Kumawat)निवास एवं शोध स्थान: झुंझुनूं, राजस्थान, भारत (Jhunjhunu, Rajasthan, India)दस्तावेज़ श्रेणी: पूर्ण तकनीकी एवं निर्माण विनिर्देश (Complete Technical & Manufacturing Specification)दिनांक: 28 नवंबर 2026अध्याय 1: शोध की पृष्ठभूमि एवं समस्या का समाधान (Research Background)भूकंप के दौरान पृथ्वी की टेक्टोनिक प्लेट्स के खिसकने से दो प्रकार की मुख्य तरंगें निकलती हैं: पहली P-Waves (प्राथमिक तरंगें) जो तेज़ गति से आती हैं लेकिन कम नुकसान करती हैं, और दूसरी S-Waves (द्वितीयक विनाशकारी तरंगें) जो कुछ सेकंड बाद आती हैं और इमारतों को गिरा देती हैं।वर्तमान में उपलब्ध भूकंपरोधी तकनीकें (जैसे Lead Rubber Bearings) केवल नई इमारतों की नींव खोदकर लगाई जा सकती हैं। भारत और दुनिया भर में करोड़ों पक्के और कच्चे मकान पहले से बने हुए हैं, जिनकी नींव खोदना असंभव है। बंटी कुमावत द्वारा विकसित यह आविष्कार बिना नींव खोदे, केवल घर के अंदर फर्श और दीवारों के कोनों में लगाकर पूरे मकान को एक स्मार्ट सुरक्षा कवच प्रदान करता है।अध्याय 2: संपूर्ण सामग्री सूची (Exhaustive Bill of Materials - BOM)इस पूरे सिस्टम को बनाने के लिए मुख्य रूप से दो अलग-अलग उपकरणों (Hardware Units) और एक सॉफ्टवेयर नेटवर्क का निर्माण किया जाता है। नीचे हर एक छोटे-बड़े पुर्जे की पूरी सूची दी गई है:भाग-A: 'मास्टर AI सेंसर यूनिट' (फर्श पर चिपकने वाला यंत्र) की सामग्री1. बाहरी सुरक्षा कवच (Outer Casing): • एयरोस्पेस-ग्रेड एल्युमिनियम 6061-T6 का मोल्डेड बॉक्स (आकार: 150mm × 150mm × 50mm, मोटाई: 3mm) — ताकि ऊपर कुछ गिरने पर भी यह टूटे नहीं। • वाटरप्रूफ और डस्टप्रूफ रबर गैसकेट सील (IP67 रेटिंग के लिए)।2. फर्श पर चिपकाने वाली सामग्री (Floor Bonding Material): • हाई-टेंसाइल इंडस्ट्रियल 2-पार्ट एपॉक्सी रेज़िन एडहेसिव (Two-Part Epoxy Adhesive) या 3M VHB हैवी-ड्यूटी स्ट्रक्चरल बॉन्डिंग पैड।3. अत्यधिक संवेदनशील सेंसर (Seismic Detection Sensors): • ADXL355 या MPU-9250 (3-Axis Low-Noise MEMS Accelerometer और Gyroscope) — जो 0.0001g तक के सूक्ष्म कंपन को महसूस कर सकता है। • Geophone Sensor (SM-24): ज़मीन के भीतर से आने वाली अति-निम्न आवृत्ति (Low-frequency P-waves) की तरंगों को पकड़ने के लिए।4. आर्टिफिशियल इंटेलिजेंस (AI) प्रोसेसिंग बोर्ड: • ESP32-S3 Dual-Core माइक्रोकंट्रोलर (32-bit, 240 MHz) या STM32H7 चिप — जिसमें TinyML (Edge AI) एल्गोरिदम लोड किया जाता है। • 16MB फ्लैश मेमोरी और 8MB PSRAM (डेटा प्रोसेसिंग के लिए)।5. सेंसर के अंदर का 'मिनी शॉक एब्जॉर्बर' सिस्टम: • 4 पीस स्टेनलेस स्टील के माइक्रो-कॉइल स्प्रिंग (Micro-Coil Springs)। • 4 पीस विस्को-इलास्टिक सिलिकॉन जेल डैम्पिंग पैड (Silicone Gel Pads) — जो मुख्य मदरबोर्ड को चारों कोनों से हवा में लटकाकर (Suspended) रखते हैं।6. वायरलेस संचार एवं अलार्म सामग्री: • LoRa SX1278 (433MHz/868MHz) लॉन्ग-रेंज ट्रांसीवर चिप (मोटी कंक्रीट की दीवारों के आर-पार सिग्नल भेजने के लिए)। • 95-डेसिबल पीज़ोइलेक्ट्रिक बज़र (चेतावनी सायरन) और हाई-ब्राइटनेस RGB LED इंडिकेटर।7. पावर सप्लाई एवं बैटरी बैकअप: • 3.7V 5000mAh लिथियम-आयरन फॉस्फेट (LiFePO4) बैटरी (जो आग नहीं पकड़ती और 10 साल चलती है)। • ऑटोमैटिक AC-to-DC चार्जिंग मॉड्यूल और वोल्टेज रेगुलेटर (AMS1117)।भाग-B: '4-इन-1 हाइब्रिड कोना कवच' (Quad-Hybrid Corner Shield) की सामग्री(प्रत्येक कमरे के चारों ऊपरी और निचले कोनों के लिए प्रति यूनिट सामग्री)1. मुख्य संरचनात्मक फ्रेम (Structural Metal Frame): • 6mm मोटी हाई-कार्बन गैल्वेनाइज्ड स्टील (Galvanized Mild Steel) की दो L-आकार की प्लेट",
+    "source": "Zenodo (CERN European Organization for Nuclear Research)",
+    "source_score": 10,
+    "doi": "10.5281/zenodo.24622629",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 34
+  },
+  {
+    "title": "High‐Linearity, High‐Resolution Capacitive Flexible Strain Sensor Based on Liquid Metal Ink Electrodes",
+    "url": "https://doi.org/10.1002/adem.71441",
+    "date": "2026-11-28",
+    "summary": "Flexible strain sensors find extensive applications, particularly in wearable electronics and soft robotics. Compared to conventional strain sensors, capacitive strain sensors are chiefly characterized by a simple structure, lower hysteresis, and excellent linearity. However, they also face challenges, including relatively low sensitivity. This paper presents a simple‐to‐fabricate, multilayer capacitive strain sensor based on a gallium–indium liquid metal ink (LM) and a modified thermoplastic polyurethane (TPU) elastomer. By introducing a barium titanate (BT)‐filled silicone rubber (SR) film as the intermediate dielectric layer, the dielectric constant is enhanced, effectively increasing the sensitivity of the sensor while maintaining exceptionally high linearity. Furthermore, encapsulation using the aforementioned TPU film, with its elastic modulus matched to that of the electrode layer, ensures robust resistance to external interference. The fabricated sensor demonstrates a high sensitivity of 0.8723 and a superb linearity of 0.9999 over a strain range of 0%−100%. Finally, potential applications for the monitoring of human physiological signals are presented, highlighting the value of the sensor in wearable electronic devices and intelligent robotics.",
+    "source": "Advanced Engineering Materials",
+    "source_score": 10,
+    "doi": "10.1002/adem.71441",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 42
+  },
+  {
+    "title": "Electromagnetic wave absorption performance of MXene/carbonyl iron powder/silicone rubber flexible composite",
+    "url": "https://doi.org/10.1007/s10854-026-19005-x",
+    "date": "2026-11-28",
+    "summary": "",
+    "source": "Journal of Materials Science Materials in Electronics",
+    "source_score": 10,
+    "doi": "10.1007/s10854-026-19005-x",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 42
+  },
+  {
+    "title": "Influence of reinforcement architecture on force and deformation in multilayer silicone dielectric elastomer actuators",
+    "url": "https://doi.org/10.1088/1361-665x/aec792",
+    "date": "2026-11-27",
+    "summary": "Reinforcement can increase the electroactive force of dielectric elastomer actuators (DEAs), but it also introduces additional mechanical stiffness. Both effects should therefore be considered when evaluating reinforcement architectures for deformation under load. We compared multilayer silicone actuators without reinforcement (ISO) with actuators reinforced by discrete, evenly spaced polyethylene terephthalate (PET) strips or a continuous carbon fiber (CF) elastomer composite. Nine actuators, three per architecture, underwent a displacement-controlled cyclic test, a fixed-stretch test, and a fixed-load test. From the force–stretch curves, we calculated passive slope, hysteresis loss, electroactive force, and cyclic strain at prescribed loads. The PET group had the largest mean passive slope and electroactive force, while the PET and CF groups produced similar cyclic strains. The force-to-passive-slope ratio was more strongly related to cyclic strain than electroactive force alone (r = 0.959). Leave-one-specimen-out cross-validation gave an RMSE of 0.141 percentage points. These results show that reinforcement design must balance electroactive force against passive resistance when motion under load is the target. Fixed-stretch electroactive force agreed closely with the cyclic value, with an RMSE of 4.4 mN. At 3 kV, cyclic strain exceeded fixed-load strain by 0.21 percentage points on average, with a relative RMSE of 8.5%. This cross-protocol discrepancy was also reflected in the relative performance of the architectures: the CF group had the largest mean fixed-load strain at all three loads. With acceptable agreement across testing protocols, the workflow provides a basis for characterizing and comparing reinforcement architectures and informing their selection for deformation under load.",
+    "source": "Smart Materials and Structures",
+    "source_score": 10,
+    "doi": "10.1088/1361-665x/aec792",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 41
+  },
+  {
+    "title": "Highly Sensitive Flexible Piezoresistive Sensor Based on Bio‐Inspired Barnacle‐Honeycomb Structure for Motion Detection and Vocal Cord Vibration Monitoring",
+    "url": "https://doi.org/10.1002/admt.71500",
+    "date": "2026-11-26",
+    "summary": "Flexible piezoresistive sensors with biomimetic structures are widely used in human–computer interaction, robotics, and wearable health monitoring. However, developing highly sensitive sensors using simple geometric designs and low‐cost materials remains a current research focus. Inspired by barnacle shells and honeycomb arrays, we propose a barnacle–honeycomb sensor (BHS) made of carbon black/silicone rubber. It has a double‐layer electrode with barnacle‐like units bearing hemispherical indentations arranged in a honeycomb pattern, enhancing stress concentration and contact‑area change under compression. Through systematic optimization of geometric parameters and carbon black (CB) content (10 wt.%), the sensor achieved a high sensitivity of 1.784 kPa −1 in the low‐pressure regime (0–0.2 kPa), an ultra‐low detection limit of 0.575 Pa, a fast response/recovery time of 25 ms/37.5 ms, and excellent stability (9000 cycles) Furthermore, the BHS demonstrated reliable performance in practical applications: when integrated into a wristband, it accurately identified six different motion states; when attached to the throat, it distinguished among voiceless speech, whispering, and normal speech; when combined with machine learning, it achieved an accuracy rate of 99.16% and could further distinguish between different words and everyday conversation. This study provides a low‐cost, easy‐to‐fabricate, high‐performance sensing strategy for next‑generation wearable systems.",
+    "source": "Advanced Materials Technologies",
+    "source_score": 10,
+    "doi": "10.1002/admt.71500",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 42
+  },
+  {
+    "title": "Speed of sound as a predictor of the photo-elastic response of soft materials to ultrasound",
+    "url": "https://doi.org/10.1364/ao.613868",
+    "date": "2026-11-25",
+    "summary": "The stress-optic coefficient is a key parameter governing the performance of optical ultrasound detectors, yet it remains unknown for many materials. Here, we develop a model based on the Lorentz–Lorenz framework that relates the stress-optic coefficient to readily measurable material properties and identifies the speed of sound as the dominant parameter. Specifically, the stress-optic coefficient is predicted to scale inversely with the square of the speed of sound. The model is validated against polymers commonly used in the ultrasound-sensing literature and shows excellent agreement with reported values. We further develop a low-frequency interferometric method for measuring silicone elastomers, whose soft nature makes characterization challenging using conventional techniques. A typical value of 0.48GPa −1 is obtained for the commonly used PDMS formulation of Sylgard 184, in general agreement with the theoretical prediction.",
+    "source": "Applied Optics",
+    "source_score": 10,
+    "doi": "10.1364/ao.613868",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 42
+  },
+  {
+    "title": "Speed of Sound as a Predictor of the Photo-Elastic Response of Soft Materials to Ultrasound",
+    "url": "https://doi.org/10.6084/m9.figshare.c.8785944",
+    "date": "2026-11-25",
+    "summary": "The stress-optic coefficient is a key parameter governing the performance of optical ultrasound detectors, yet it remains unknown for many materials. Here, we develop a model based on the Lorentz--Lorenz framework that relates the stress-optic coefficient to readily measurable material properties and identifies the speed of sound as the dominant parameter. Specifically, the stress-optic coefficient is predicted to scale inversely with the square of the speed of sound. The model is validated against polymers commonly used in the ultrasound-sensing literature and shows excellent agreement with reported values. We further develop a low-frequency interferometric method for measuring silicone elastomers, whose soft nature makes characterization challenging using conventional techniques. A typical value of 0.48 TPa^{-1} is obtained for the commonly used PDMS formation of Sylgard 184, in general agreement with the theoretical prediction.",
+    "source": "Figshare",
+    "source_score": 10,
+    "doi": "10.6084/m9.figshare.c.8785944",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 42
+  },
+  {
+    "title": "Modulating chain conformations and hydrogen-bond dynamics at silica–rubber interfaces for enhanced energy dissipation in composites",
+    "url": "https://doi.org/10.1073/pnas.2619821123",
+    "date": "2026-11-25",
+    "summary": "The polymer-nanoparticle interphase is essential for fabricating high-performance nanocomposites, as it dictates mechanical properties through interfacial stress transfer and energy dissipation. However, engineering the buried interphases remains challenging due to the complex hierarchical structure and methodological limitations, particularly in silica-rubber systems where confined polymer chain conformation and hydrogen-bond dynamics are poorly resolved. Herein, a selective polymer-removal technique was developed to strip free and loosely bound polymer under extreme conditions, enabling TEM visualization of polymer chain-like interfacial features consistent with train-, loop-, and tail-like adsorption motifs in silica/silicone rubber nanocomposites. Correlative analysis combining STEM-EELS, high-resolution NMR, in situ variable-temperature IR, and 2D low-field NMR spectroscopy resolves hydrogen bonding between silica surface hydroxyls and silicone backbone oxygen atoms (Si-O-H···O-Si), which exhibit temperature-dependent behavior. Quantitative analysis reveals the strategic modulation of interphase layer thickness: As the apparent hydroxyl density of silica varied from 2.1 to 12.9 OH nm-2, the interphase thickness increased from 4.1 ± 0.8 nm to 13.2 ± 1.4 nm (9.5 mol% polymer phenyl); increasing the polymer phenyl content to 29.7 mol% further expands the layer to 23.4 ± 1.0 nm. Molecular dynamics simulations also suggest that higher silica surface hydroxyl density enhances multipoint adsorption of polymer chain, which promotes the formation of loop and train conformations. These confined chain arrangements are consistent with the reduced Arrhenius activation energy from 101 to 50 kJ mol-1 measured by dynamic rheology, which facilitates interfacial chain mobility and hydrogen-bond exchange during deformation. These findings provide molecular-level insights for the rational design of polymer nanocomposites.",
+    "source": "Proceedings of the National Academy of Sciences",
+    "source_score": 10,
+    "doi": "10.1073/pnas.2619821123",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 42
+  },
+  {
+    "title": "Data File 1: Interferometer waveforms of silicone elastomers and silicone oil under 100 kHz ultrasound",
+    "url": "https://doi.org/10.6084/m9.figshare.34737174",
+    "date": "2026-11-25",
+    "summary": "Normalized interferometer waveforms underlying Table 1 and Fig. 2(b): for each of the 11 materials (Sylgard 184 at mixing ratios 1:5–1:50, Sylgard 527, LS 6943, RTV 615, and silicone oil), the 10 acquisitions with the highest peak-to-peak amplitude, measured at 1550 nm under a 100 kHz ultrasound pulse. Each column is sin(Δφ(t)); the first column is time in µs. The analysis is described in Supplement 1.",
+    "source": "Figshare",
+    "source_score": 10,
+    "doi": "10.6084/m9.figshare.34737174",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 42
   }
 ]
