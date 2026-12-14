@@ -1,0 +1,307 @@
+[
+  {
+    "title": "Multidirectionally flexible thermoelectric device with conformable phase-change material heatsink for wearable cooling applications",
+    "url": "https://doi.org/10.1088/2058-8585/aec4eb",
+    "date": "2026-11-20",
+    "summary": "Wearable thermoelectric devices have gained increasing attention for their ability to provide localized temperature regulation through active cooling. Traditional thermoelectric devices (TEDs), often packaged with rigid ceramic components, face significant challenges in flexibility and adaptability for wearable applications. In this work, we present a highly flexible thermoelectric (TE) module enabled by an engineered copper electrode pattern, together with bismuth telluride–based thermoelectric pillars and an Ecoflex silicone rubber insulating matrix. The engineered electrode pattern enables bending up to approximately 180° in two orthogonal directions while maintaining electrical connectivity. To improve thermal management, a flexible heatsink incorporating aluminum nitride (AlN) and phase-change material (PCM) was integrated with the TE module to form a flexible TED. The integrated device achieved a maximum temperature difference of approximately 12.5 K between its hot and cold sides. Furthermore, a closed-loop proportional–integral–derivative (PID) control system was developed to regulate the cooling-side temperature of the TED. The effects of insulating layer thickness for TE module and different configurations of heatsink, including AlN loading and PCM, were systematically evaluated on cooling duration and temperature regulation under varying temperature conditions. Cooling cycling tests with exchangeable heatsinks further demonstrated repeated cooling operation while maintaining the desired temperature. The bending test was conducted for TE modules with a resistance change of only 2.4% after 1000 bending cycles, indicating good electrical durability. These results demonstrate the combined multidirectional flexibility, temperature-regulated cooling capabilities, and electrical durability of the TED, providing a practical approach toward wearable thermoelectric cooling management.",
+    "source": "Flexible and Printed Electronics",
+    "source_score": 10,
+    "doi": "10.1088/2058-8585/aec4eb",
+    "topics": [
+      "Thermal Management"
+    ],
+    "matched": [
+      "aluminum nitride"
+    ],
+    "score": 60
+  },
+  {
+    "title": "Synthesis of Polyhedral Oligomeric Silsesquioxane Based on Molecular Design and Its Performance Research in Silicone Rubber",
+    "url": "https://doi.org/10.1002/pen.71024",
+    "date": "2026-11-24",
+    "summary": "ABSTRACT \n                   \n                    Silicone potting compounds are widely used in the field of electronic encapsulation; however, conventional filler modification typically requires high filler loading and can compromise the material's processability and mechanical properties. In this study, we synthesized nC‐POSS (2C/4C/6C/8C) with a tunable number of crosslinking groups via photo‐click chemistry. We introduced it as a reactive nano‐crosslinking agent into vinyl‐terminated PDMS to prepare room‐temperature vulcanizing silicone rubber (nC‐POSS‐SR). The dispersion, crosslinking network, thermal properties, mechanical properties, dynamic thermomechanical properties and electrical properties of the composite materials were systematically investigated. nC‐POSS achieves good dispersion through inorganic–inorganic affinity and organic–organic compatibility; its vinyl groups undergo a hydrosilylation reaction with Si–H bonds to form additional crosslinking sites. The 4C‐POSS‐SR/10% composite exhibited the best overall performance: tensile strength increased from 0.73 to 2.29 MPa (+213%), while elongation at break and energy storage modulus increased in tandem; the gel fraction and crosslinking density reached their maximum values (96% and 3.4 × 10\n                     −4 \n                     mol/cm\n                     3 \n                    , respectively). In an air atmosphere, the\n                     T \n                     5% \n                    of 2C‐POSS‐SR/10% increased by 122.29°C, while the 8C‐POSS‐SR/10% composite achieved a residual carbon content of 65.88% at 800°C; testing in an N\n                     2 \n                    atmosphere further confirmed the material's intrinsic thermal stability. The composites maintained a high volume resistivity (&gt; 10\n                     14 \n                     Ω cm) and low dielectric loss (&lt; 0.01 at 1 kHz), with the dielectric constant being lowest at a 10% loading. Excessive filling (15%) causes agglomeration and incomplete curing, leading to a decline in performance. These lightweight (1.01–1.03 g/cm\n                     3 \n                    ) nC‐POSS‐SR composites combine excellent mechanical, thermal and insulating properties, offering broad application prospects in the field of high‐performance electronic packaging.",
+    "source": "Wiley - Polymer Engineering and Science",
+    "source_score": 13,
+    "doi": "10.1002/pen.71024",
+    "topics": [
+      "EMI and Conductivity"
+    ],
+    "matched": [
+      "volume resistivity"
+    ],
+    "score": 55
+  },
+  {
+    "title": "Influence of Wollastonite Surface Functionality on Cure Characteristics, Network Structure, Viscoelastic Behavior, and Mechanical Performance of Peroxide‐Cured\n                     VMQ \n                    Elastomers",
+    "url": "https://doi.org/10.1002/pen.71081",
+    "date": "2026-12-04",
+    "summary": "ABSTRACT \n                   This study investigated how commercial wollastonite fillers with different surface functionalities affect the network structure, interfacial interactions, and performance of peroxide‐cured VMQ elastomers. Unmodified, amino‐, epoxy‐, methacrylate‐, and vinyl‐functionalized wollastonites were incorporated into the VMQ matrix at 10 phr. The role of surface modification in elastomer performance was assessed by evaluating filler‐polymer interactions, mechanical and viscoelastic behavior, and effective cross‐linking density. The results showed that adding wollastonite improved vulcanization behavior and supported the development of the elastomer network structure. Wollastonite addition strengthened filler‐polymer interactions, while surface functionality influenced the resulting network structure and the magnitude of mechanical, viscoelastic, and thermomechanical responses. Swelling experiments showed an increase in effective cross‐linking density and a decrease in the average molecular weight between cross‐links. This indicates that surface modification contributes to the formation of a more efficient network structure by limiting chain mobility. Overall, wollastonite surface functionality was found to be an important parameter influencing filler‐polymer interfacial interactions and network structure development, with corresponding effects on the mechanical, thermomechanical, and viscoelastic behavior of peroxide‐cured VMQ elastomers.",
+    "source": "Wiley - Polymer Engineering and Science",
+    "source_score": 13,
+    "doi": "10.1002/pen.71081",
+    "topics": [
+      "Low Friction and Surface"
+    ],
+    "matched": [
+      "surface modification"
+    ],
+    "score": 53
+  },
+  {
+    "title": "Retrofittable Surface Modifications to Everyday Furniture Alter Hand-Environment Interaction During Sit-to-Stand Movements in Older Adults",
+    "url": "https://doi.org/10.3390/bioengineering13111378",
+    "date": "2026-11-18",
+    "summary": "Older adults use furniture during sit-to-stand (STS), but effects of small surface modifications remain unclear. This exploratory within-participant study examined hand forces across table-surface configurations and millimeter-scale edge-protrusion heights during two preparatory trunk movements followed by STS. Of 59 participants, 56 were analyzed. Participants performed trials using the Normal surface, PVC sheet, silicone rubber, grooved MDF, and edge protrusions of 3, 5, and 7 mm. Condition order was randomized within two fixed-order blocks; Normal served as the surface-block reference. Peak horizontal pulling and downward vertical forces were normalized by body weight. PVC and silicone rubber showed significantly higher horizontal peaks than Normal (mean paired differences: +0.62 and +0.81 percentage points of body weight, respectively). Exploratory height comparisons showed higher horizontal peaks at 7 than 3 mm (+1.18 percentage points, 95% confidence interval: 0.55–1.90). No significant vertical-force differences were detected within either block. These findings suggest that local furniture surface configurations and protrusion heights may influence task-level hand-force use. However, small surface differences may not be distinguishable from condition-dependent measurement error; functional benefits, attachment security, and furniture stability remain unestablished.",
+    "source": "Bioengineering",
+    "source_score": 10,
+    "doi": "10.3390/bioengineering13111378",
+    "topics": [
+      "Low Friction and Surface"
+    ],
+    "matched": [
+      "surface modification"
+    ],
+    "score": 52
+  },
+  {
+    "title": "Mechanical Property Test and Numerical Analysis of the Sealing Material between the Lining Plates of the Assembled Channel",
+    "url": "https://doi.org/10.1061/jmcee7.mteng-24612",
+    "date": "2026-11-19",
+    "summary": "In cross-basin water conveyance channel projects in cold and arid areas, solving frost heaving damage is a key issue. Large-scale prefabricated water conveyance structures can be effectively controlled, and the performance of interplate sealing materials is the key to determining whether leakage occurs. This study examines the mechanical properties of sealing materials used between lining plates of prefabricated channels through physical tests on both the sealing materials and composite members under freeze–thaw cycling conditions. A comprehensive performance loss retention rate ( R ) is proposed as an evaluation index for material performance. There were several key results. First, in our study of sealant materials, after nine freeze–thaw cycles, the flexural capacity of silicone rubber sealant (SR) decreased by 30.13%, its compressive modulus decreased by 44.5%, and its tensile strength decreased by 25.3%. Polysulfide sealant (PS) and polyurethane sealant (PU) also exhibited degradation, whereas modified silane sealant (MS) showed the least reduction in flexural and tensile strength, with decreases of only 10.12% and 6.7%, respectively. Second, in our study of the microscopic mechanism, we found that freezing causes localized shrinkage in the materials and a reduction in pore structure. However, after nine freeze–thaw cycles, the number of large-pore structures increased, while that of small-pore structures decreased. The proportions of pores with a Feret diameter less than 5 μm in SR, MS, PS, and PU were 3.28%, 2.45%, 3.3%, and 4.26%, respectively. Third, in the analysis on composite members, bending tests found that the strength loss of SR material was 75.04%, while MS exhibited the smallest loss at 32.02%. In compression tests, however, SR showed the least modulus attenuation. In tensile tests, MS material demonstrated the highest bonding strength, with only a 25.4% decrease—the smallest among the materials—and an R -value as high as 81.41%. Finally, we conducted numerical simulation, where the mutual contact model of soil lining was introduced, and the corresponding physical model test was established. It is found that the numerical test results are larger than the actual test results, but the simulation results are basically consistent with the physical test results. The comprehensive comparison shows that the MS material performs best among the four sealant materials.",
+    "source": "Journal of Materials in Civil Engineering",
+    "source_score": 10,
+    "doi": "10.1061/jmcee7.mteng-24612",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 51
+  },
+  {
+    "title": "Graphenes acting as antioxidants for fluorosilicone rubber to improve its thermal oxidative stability",
+    "url": "https://doi.org/10.1177/00952443261485114",
+    "date": "2026-08-27",
+    "summary": "As an essential elastomer used in edge technologies, fluorosilicone rubber (FSR) suffers serious oxidative aging problem when serving at high temperature. This paper focused on the antioxidant properties of graphene for FSR and the corresponding mechanism. In this study, a series of graphene/FSR composites were prepared. The thermal-oxidative stability of the graphene/FSR cured compound were investigated via thermogravimetric analysis (TGA), isothermal degradation test at 280, 320 and 350°C, and thermal aging test at 230°C for 72 h. The results showed the FSR incorporating of 0.5 wt% of graphene could maintain more than 90% of tensile strength after aging at 230°C for 72 h. The antioxidant mechanism of graphene was further investigated by electron paramagnetic resonance (EPR). It was shown that graphene has powerful radical scavenging activity and inhibited the oxidation scission of the side groups, which might be prime reason for the antioxidant properties of graphene.",
+    "source": "SAGE - Journal of Elastomers and Plastics",
+    "source_score": 13,
+    "doi": "10.1177/00952443261485114",
+    "topics": [
+      "Aging and Compression"
+    ],
+    "matched": [
+      "thermal aging"
+    ],
+    "score": 48
+  },
+  {
+    "title": "Polydimethylsiloxane Elastomer Containing a Carbon Dioxide-Curable Component with Tunable Stiffness",
+    "url": "https://doi.org/10.1021/acs.macromol.6c02341",
+    "date": "2026-11-23",
+    "summary": "Abstract \n                   Carbon dioxide (CO2)-curable elastomers, with increasing moduli upon CO2 exposure, are attractive as functional polymer materials for CO2 capture and utilization. Polyethyleneimine (PEI) has conventionally been used as the CO2-curable component; however, PEI-based elastomers lose their CO2 curability when the PEI content exceeds a certain threshold, and the stiffness of their CO2-cured domains is difficult to adjust as per convenience. To address these limitations, we investigated amine-functionalized polydimethylsiloxane (amine-PDMS) as an alternative CO2-curable component. Amine-PDMS reacts with CO2 even in the bulk state, and the stiffness of its CO2-cured domains can be controlled by varying the amine content. We synthesized CO2-curable silicone elastomers comprising an amine-PDMS containing 52 mol% amine units (a52) and an epoxy-terminated PDMS. The resulting materials formed disordered microphase-separated structures consisting of CO2-curable a52-rich domains and highly CO2-permeable PDMS-rich domains. CO2 diffused into the bulk material through the PDMS-rich domains and reacted with the amine groups in the a52-rich domains to form ammonium carbamate and carbamic acid. Consequently, the a52-based elastomers exhibited rapid CO2-curing behavior over a broad composition range. CO2 addition increased the glass transition temperature of the a52-rich domains to approximately 40 °C and increased the modulus of the elastomers by up to approximately 670-fold. By varying the a52 content, the modulus, strain at break, and toughness of the CO2-cured elastomers were able to be tuned over wide ranges; for example, the Young's modulus of the CO2-cured materials is tunable from 1.5 to 800 MPa. Thus, amine-PDMS as the CO2-curable component is a practical strategy for controlling the stiffness of the CO2-cured domains and for designing CO2-curable elastomers with widely tunable mechanical properties.",
+    "source": "ACS - Macromolecules",
+    "source_score": 15,
+    "doi": "10.1021/acs.macromol.6c02341",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 47
+  },
+  {
+    "title": "HYDROGEN TRANSPORT AND FAILURE OF RUBBER SEALING MATERIALS IN HIGH-PRESSURE HYDROGEN: A REVIEW OF CHARACTERIZATION, COMPATIBILITY, AND FAILURE-RESISTANT DESIGN",
+    "url": "https://doi.org/10.5254/rct.26.00043",
+    "date": "2026-08-31",
+    "summary": "ABSTRACT \n                   Rubber seals in high-pressure hydrogen systems undergo coupled gas transport, deformation, damage, and leakage during pressurization and decompression. Delayed hydrogen release may cause swelling, rapid gas decompression damage, cyclic cracking, interfacial degradation, and seal failure. This review links hydrogen uptake and transport with swelling, damage evolution, and seal-level performance. Diffusivity, solubility, and permeability are discussed together with pressure, temperature, exposure time, decompression path, cycling history, specimen geometry, and formulation. Desorption analysis, microscopic characterization, in situ swelling observation, leakage testing, and coupled simulation are compared according to their outputs and limitations. Representative quantitative data are summarized with their test conditions, whereas NBR, HNBR, EPDM, fluoroelastomer, vinyl methyl silicone rubber, and emerging composite systems are interpreted within condition-bounded service windows. Matrix regulation, filler design, coatings, and barrier-toughening strategies are also reviewed. Reliable material selection requires linking specimen-scale transport and swelling with damage, leakage, and actual seal durability.",
+    "source": "Rubber Chemistry and Technology",
+    "source_score": 14,
+    "doi": "10.5254/rct.26.00043",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "material_score": 18,
+    "keyword_score": 0,
+    "application_score": 9,
+    "recency_score": 2,
+    "novelty_score": 4,
+    "score": 47
+  },
+  {
+    "title": "Hydrothermal degradation of silicone rubber: Synergistic regulation of water transport and network evolution by graphene and CeO2",
+    "url": "https://doi.org/10.1016/j.compscitech.2026.111913",
+    "date": "2027-01-01",
+    "summary": "",
+    "source": "ScienceDirect - Composites Science and Technology",
+    "source_score": 14,
+    "doi": "10.1016/j.compscitech.2026.111913",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 46
+  },
+  {
+    "title": "Linking fiber-dependent char architecture to ablation resistance in silicone rubber composites under coupled thermo-mechanical-oxidative loading",
+    "url": "https://doi.org/10.1016/j.polymer.2026.130975",
+    "date": "2027-01-01",
+    "summary": "",
+    "source": "ScienceDirect - Polymer",
+    "source_score": 13,
+    "doi": "10.1016/j.polymer.2026.130975",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "material_score": 18,
+    "keyword_score": 0,
+    "application_score": 0,
+    "recency_score": 10,
+    "novelty_score": 4,
+    "score": 45
+  },
+  {
+    "title": "Methylboronic acid-derived linear polyborosiloxanes with fluorinated side-chain regulation for stable Si–O–B dynamic silicone elastomers",
+    "url": "https://doi.org/10.1016/j.polymer.2026.131112",
+    "date": "2027-01-01",
+    "summary": "",
+    "source": "ScienceDirect - Polymer",
+    "source_score": 13,
+    "doi": "10.1016/j.polymer.2026.131112",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "material_score": 18,
+    "keyword_score": 0,
+    "application_score": 0,
+    "recency_score": 10,
+    "novelty_score": 4,
+    "score": 45
+  },
+  {
+    "title": "Dynamic Compression Behavior of\n                     UV \n                    ‐Aged Silicone Rubber Across Wide Ranges of Strain Rate and Temperature",
+    "url": "https://doi.org/10.1002/pen.71056",
+    "date": "2026-11-27",
+    "summary": "ABSTRACT \n                   \n                    To elucidate the dynamic response of silicone rubber subjected to extreme thermal environments and high strain‐rate loading, dynamic compression tests were conducted using a split Hopkinson pressure bar (SHPB) on specimens with different equivalent aging times over a temperature range of −40°C to 200°C and strain rates of 1 × 10\n                     3 \n                    –7 × 10\n                     3 \n                     s\n                     −1 \n                    . Constant strain‐rate loading was achieved through waveform shaping. Microstructural evolution and damage mechanisms were characterized using differential scanning calorimetry (DSC) and scanning electron microscopy (SEM). The results show that silicone rubber exhibits pronounced strain‐rate sensitivity across the investigated temperature range. Increasing temperature generally reduces the dynamic stiffness, while the strain‐rate dependence varies with temperature. At −40°C, the material exhibits a markedly different mechanical response, with a pronounced increase in stiffness under high‐rate loading. The effect of UV aging on the modulus is also temperature‐dependent: non‐monotonic variations are observed between −20°C and 200°C, whereas a progressive decrease occurs at −40°C with increasing nominal aging level. SEM observations reveal more extensive cracking, tearing, and delamination in the aged specimens under the examined loading conditions. DSC measurements identify a pronounced low‐temperature endothermic event near −42°C, although its physical origin cannot be definitively determined from the present results. These findings provide experimental insight into the combined effects of temperature, strain rate, and accelerated UV aging on the dynamic compressive response of silicone rubber, and may serve as a reference for evaluating its mechanical behavior under comparable thermal and dynamic loading conditions.",
+    "source": "Wiley - Polymer Engineering and Science",
+    "source_score": 13,
+    "doi": "10.1002/pen.71056",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 45
+  },
+  {
+    "title": "Processing of High Consistency Rubber and Liquid Silicone Rubber",
+    "url": "https://doi.org/10.3139/9781569909843",
+    "date": "2026-12-07",
+    "summary": "",
+    "source": "Carl Hanser Verlag GmbH & Co. KG eBooks",
+    "source_score": 10,
+    "doi": "10.3139/9781569909843",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 44
+  },
+  {
+    "title": "Controllable Triboelectric Performance in Self-Healable Polydimethylsiloxane with Reversible [4+4] Cycloaddition for Stable Ultraviolet Recording and Reconfigurable Triboelectric Matrix with Anticounterfeiting",
+    "url": "https://doi.org/10.1021/acsami.6c15484",
+    "date": "2026-12-03",
+    "summary": "Abstract \n                   Charge density and surface potential are crucial for the output performance of triboelectric nanogenerators (TENGs). However, achieving stable and persistent modulation of these parameters remains a challenge. Herein, we present a designed strategy to manipulate the electronic state by incorporating anthracene groups into a self-healing polydimethylsiloxane (PDMS) elastomer that serves as the triboelectric layer. Based on the reversible and characteristic [4+4] cycloaddition triggered by 365 and 254 nm UV light, the synthesized PDMS elastomer functions as the selective UV recorder for the wavelength of 254 and 365 nm. A significant decrease in open-circuit voltage (over 70%) was demonstrated upon UV irradiation, and this decrease persists even after the UV source is removed. This controllable and persistent modulation of the electronic state enables potential applications in UV light energy recording, information recording, and advanced anticounterfeiting technologies.",
+    "source": "ACS Applied Materials and Interfaces",
+    "source_score": 15,
+    "doi": "10.1021/acsami.6c15484",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 43
+  },
+  {
+    "title": "The role of in situ crosslinked polysiloxane/polylactide micro-networks on the PLA brittle–ductile transition",
+    "url": "https://doi.org/10.1016/j.polymer.2026.131102",
+    "date": "2027-01-01",
+    "summary": "",
+    "source": "ScienceDirect - Polymer",
+    "source_score": 13,
+    "doi": "10.1016/j.polymer.2026.131102",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 42
+  },
+  {
+    "title": "Robust conjugated photothermal solids enable ambient localized welding of Si–H silicone elastomers",
+    "url": "https://doi.org/10.1016/j.coco.2026.103011",
+    "date": "2026-12-04",
+    "summary": "",
+    "source": "Composites Communications",
+    "source_score": 10,
+    "doi": "10.1016/j.coco.2026.103011",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 42
+  },
+  {
+    "title": "Ecoflex-Based Ultrasoft Silicone Systems for Oral Healthcare: Structure–Property–Function Relationships and a Translational Roadmap",
+    "url": "https://doi.org/10.3390/polym18233072",
+    "date": "2026-12-04",
+    "summary": "Ecoflex is a commercial silicone elastomer investigated in oral tissue models and selected compliant devices. This review relates formulation, curing, surface engineering, and composite design to function in biomimetic simulation, therapeutic and rehabilitative devices, and biointegrated monitoring. Evidence is organized as direct oral/intraoral, craniofacial/extraoral head-and-neck, and transferable non-oral studies. Oral findings include laboratory models, saliva assays, and selected animal or short-term human device demonstrations; non-oral work contributes material mechanisms and design concepts. Mechanical data are interpreted in their measurement contexts to identify the deformation and loading conditions relevant to each application. Composite and interfacial studies identify trade-offs among compliance, strength, extensibility, and functional stability. A formulation-screening framework connects these findings to application-specific testing. Current evidence supports specific model and prototype functions, while comparative clinical effectiveness, durability under prolonged oral exposure, and the biological safety of final mucosa-contacting formulations remain insufficiently established.",
+    "source": "Polymers",
+    "source_score": 10,
+    "doi": "10.3390/polym18233072",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 42
+  },
+  {
+    "title": "7 Testing of Silicone Elastomers",
+    "url": "https://doi.org/10.3139/9781569909843.007",
+    "date": "2026-12-04",
+    "summary": "",
+    "source": "Carl Hanser Verlag GmbH & Co. KG eBooks",
+    "source_score": 10,
+    "doi": "10.3139/9781569909843.007",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 42
+  },
+  {
+    "title": "Numerical and Experimental Investigation of Rubber-Pad Bulging of Aluminum Tubes",
+    "url": "https://doi.org/10.1088/2631-8695/aecaa1",
+    "date": "2026-12-04",
+    "summary": "In this study, the rubber-pad forming process of an aluminum tube reducer using elastomeric pads was investigated numerically and experimentally. A three-dimensional model was developed in Abaqus/Explicit and validated against experimental wall-thickness measurements obtained using the SPU pad. The validated model was subsequently employed to investigate the effects of elastomeric pad stiffness and initial length on forming performance. Three types of pads, namely soft polyurethane (SPU), medium-hardness silicone rubber (MSR), and medium-hardness polyurethane (MPU), were evaluated at three different initial lengths. Their performance was compared in terms of forming force, free-end displacement, thickness distribution, and maximum thinning. The results showed that increasing pad stiffness improved tube expansion, promoted axial material feeding, produced a more uniform thickness distribution, and reduced thinning in the diameter-transition region through more effective pressure transmission. The effect of increasing the initial pad length depended on the pad material. Although a longer pad generally promoted a more uniform pressure distribution and reduced strain concentration in the transition region, its effect on free-end displacement was negligible for the SPU pad. Furthermore, increasing the initial pad length reduced the forming force for the MPU and MSR pads, whereas the forming force for the SPU pad remained nearly constant. Under optimum conditions, the use of an MPU pad with an initial length of 100 mm, compared with the SPU pad, resulted in a 35% increase in the free-end displacement of the tube and a reduction of 2.3 percentage points in maximum thinning (from 9.4% to 7.1%), corresponding to an approximately 24.5% relative reduction in maximum thinning, while producing the most uniform thickness distribution. Overall, the results demonstrate that the appropriate selection of elastomeric pad stiffness and initial length can improve the geometric quality of aluminum tube reducers and control wall thinning, although the influence of pad length depends on the pad material.",
+    "source": "Engineering Research Express",
+    "source_score": 10,
+    "doi": "10.1088/2631-8695/aecaa1",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 42
+  },
+  {
+    "title": "3 Classification of Silicone Rubbers",
+    "url": "https://doi.org/10.3139/9781569909843.003",
+    "date": "2026-12-04",
+    "summary": "",
+    "source": "Carl Hanser Verlag GmbH & Co. KG eBooks",
+    "source_score": 10,
+    "doi": "10.3139/9781569909843.003",
+    "topics": [
+      "General Silicone"
+    ],
+    "matched": [],
+    "score": 42
+  }
+]
